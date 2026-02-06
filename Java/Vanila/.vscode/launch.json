@@ -1,0 +1,49 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Fibonaccy",
+            "request": "launch",
+            "mainClass": "iteration.Fibonaccy",
+            "projectName": "Vanila_13868910"
+        },
+        {
+            "type": "java",
+            "name": "dicision",
+            "request": "launch",
+            "mainClass": "iteration.dicision",
+            "projectName": "Vanila_13868910"
+        },
+        {
+            "type": "java",
+            "name": "CircleArea",
+            "request": "launch",
+            "mainClass": "variable.CircleArea",
+            "projectName": "Vanila_13868910"
+        },
+        {
+            "type": "java",
+            "name": "EvaluateNetSalary",
+            "request": "launch",
+            "mainClass": "variable.EvaluateNetSalary",
+            "projectName": "Vanila_13868910"
+        },
+        {
+            "type": "java",
+            "name": "GetDataFromKeyboard",
+            "request": "launch",
+            "mainClass": "variable.GetDataFromKeyboard",
+            "projectName": "Vanila_13868910"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        }
+    ]
+}

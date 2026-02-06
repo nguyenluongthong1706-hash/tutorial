@@ -1,0 +1,151 @@
+Tiếng anh:
+** Introduce my shelf
+My name is Nguyen Luong Thong. I am 22 years old and currenly a final year student at PNV, a non-governmental organozation that provides IT education for disadvantage students (student with dificult circumstances)
+* Why are you older than someone in your class?
+Because I joine PNV when I was 20 years old which is later than most of student in my class
+* Why do you attend late?
+Because I learned about PNV when I was already 20 years old
+* What did you do before joining PNV?
+Before joining PNV, I did several jobs to support my family. I helped with farm work, fed pig, worked in riced fields with my mother, and worked as a construction assistant in my grandmother.
+* Why did you leave the Da Nang Arrchitecture university?
+There are some reason for that. One of all, The tuition fees werre beyoud my family's finiancial ability. 
+another one, i faced some mental health challenges such as stress and lack of motivation. At that time, I didn't have a clear goal before the National High School Graduation Examination, so didn't prepare well enough or carefilly research suitable universities. 
+After making an unsuitable choice, I realzed that the university was not right fir fo me. This experience was dificult, but with encourgement and support from my family, I overcame it.
+
+** What is your hobby?
+I link sport such as football, vlollyball, bathminton, and link play video game in the free time and view the moview, Specificly the moview with kind of action
+
+** What do you goal?
+My goal is to become a software engineer. In the long term, I aim to become a senior software engineer within the next 7 years.
+* Why do you want to become a software enggineer?
+I am passionate about programming. I enjoy analyzing problems and building software solutions to solve real-world issues.
+* Why do you choose Enosta company?
+I chose Enosta because I heard that it has a positive and friendly working environment. I also appreciate the company’s vision of contributing to Da Nang’s digital and technological development. I believe that Enosta is a good place for me to learn, grow, and contribute as a software developer.
+/~~~~~~~/
+*** Enosta
+Công ty được thành lập bơi Cô Trần Hạnh Trang
+Có 3 trụ sở Viet Nam, Canada, và Ustalia
+Nhóm Enosta
+1. Enosta: Công ty mũi nhon, cung cấp trọn bộ giải pháp cho sản phẩm gồm tư vấn thiết về và phát triển sản phẩm, giả pháp về thương hiệu và ra mắt thị trường
+2. Smators: sản phẩm mang laiuj những giải pháp để đáp ứng nhu cầu cảu chủ sở hữu cho các bất động sản cho thuê.
+3. Enosta Space trung tâm kết nối, cố vần, tìm vôn ch công ty stanr up
+
+Value:
+Empowerment : Trao quyền
+innovation: Sự đổi mới
+accountability: trách nhiệm tập thể
+Empathy: Đồng cảm
+Impact: Mang lạu giá trị thực thụ
+agility: Nhanh nhẹn
+-----------------------------
+Technical
+-----------------------------
+Commond
+**MVC modern
+MVC là kiến trúc phần mềm có 3 phần: Model, View and Controler.
+Model nới tương tác database và sử logic business.
+View là phần nhận thao tác từ người dùng và hiển thị giao diện cho người xem
+* Mối quan hẹ giữa các module
+Model và Controller:
+- Controllder gọi model để truy vấn hoặc cập nhật dữ liệu
+- Model đưa dữ liệu về cho controller
+View and Controller
+- View gửi request đén controller
+- Controller xử lý reques và  gủi dữ liệu lại cho view
+Controller là phần kết nối Model và Controller
+** Restfull API
+Restfull là API tuân theo các quy tắc REST, trong đó
+- Mối tài nguyên (Resuource lf các đối tượng trong hệ thống) được bieur diễn bằng url
+- Sử dụng HTTP method để thao tác dữ liệu (GET, POST, PYT, DELETE)
+- Dữ liệu thường tả về ở dạng Json, định dạng dữ lệ chủ yếu của Resfull API. Trong đó môi đt dữ liệu đặt trong {}và dự liệu dduwoj biểu diễn từng cặp key và value.
+* Khác nhau resource, url và endpoint
+- resource là một đơn vị tài nguyên trong hệ thông. vd product, user
+- url là phần định danh cho resource hệ thống
+- endpoint là cách thức truy cập resource gòm url và method request cua restfull api.
+* api là gì
+API  (Application Prigramming Interface) là cầu nối giúp các phần mềm/ giao diện giao tiếp với nhau.
+Trong lập trình API là tập các quy tắc và phương thức để
+- Gửi yêu cầu
+- nhận dữ liệu. 
+* Status
+200: ok
+201:Created
+400: Bad request
+401: Uuthorizaed
+403: Fobiden
+404: Not found
+500: Server Error
+* Các nguyên tắc
+Stateless: không lưu trạng thái
+Client - server sepration
+uniform interdace: giao diện thống nhất
+- url rõ ràng
+- method đúng chức năng
+- response nhất quán
+- Resouces - based  tập trng vào resource, khong phải hành động
+- Layerred system
+** MySQL
+
+** Laravel
+Laravel là một PHP framework dùng để xây dựng web application theo mô hình MVC.
+** ReactJS
+ReactJS là một thư viện JavaScript do Facebook phát triển, dùng để xây dựng giao diện người dùng (UI).
+SPA (Single Page Application) là ứng dụng web chỉ tải một lần, sau đó cập nhật nội dung mà không reload trang.
+React Hooks là các hàm giúp sử dụng state và lifecycle trong function component.
+Các hook phổ biến gồm useState, useEffect, useContext, useRef, useMemo và useCallback
+- useState: Dùng để lưu và thay đổi dữ liệu trong component
+- useEffect:dùng để xử lý side effects trong function component, tương đương với lifecycle methods như componentDidMount, componentDidUpdate và componentWillUnmoun
+- useContext: Dùng để truyền dữ liệu giữa các component mà không cần props drilling
+- useEffect: useRef dùng để tham chiếu DOM hoặc lưu giá trị mà không gây re-render component
+- useMemo dùng để tối ưu hiệu năng bằng cách tránh tính toán lại các giá trị không cần thiết
+- useCallback dùng để memoize function, tránh tạo lại function khi component re-render
+*
+1️ Mount (khởi tạo)
+--> Component được tạo và render lần đầu.
+2️ Update (cập nhật)
+--> Component render lại khi state/props thay đổi.
+3️ Unmount (hủy)
+--> Component bị xóa khỏi UI.
+
+** JS
+Trong JavaScript, scope là phạm vi truy cập biến.
+Có các loại scope chính: global scope, function scope, block scope và lexical scope.
+var có function scope, còn let và const có block scope.
+JavaScript tìm biến theo scope chain từ trong ra ngoài.
+* kIỂU DỮ LIỆU 
+JS có 2 nhóm kiểu dữ liệu chính
+1 nguyên thủy  Primitive
+- Number
+- String
+- Boolean
+- Underfined
+- Null
+- Symbo
+- Bigint
+2 Tham chiều Reference
+- Object
+- Arrray
+- Function
+- Date, Map, Set, RegExp
+--> Dùng typeof để kiểm tra dữ lieu
+
+*8 Git
+(1) Working Directory
+        ↓ git add
+(2) Staging Area
+        ↓ git commit
+(3) Local Repository
+        ↓ git push
+(4) Remote Repository
+
+/~~~~~~/ Project
+1. Funiture project
+
+2. Job Seeking website
+
+3. Learning Tracking System
+
+
+-----------------------
+Soft Skill
+-----------------------
